@@ -24,7 +24,7 @@ Internationalization & Localization Test.
 Automatisation et industrialisation des déploiements ERP « OnPrem ».
 
 ### Quality & Test Engineer — TENOR EDI Services
-*Mars 2019 à mars 2024 · Paris*
+*Mars 2019 à mars 2023 · Paris*
 
 Produit DEX – Data Exchanger : tests des produits du point de vue de l'usage client, mise en place du processus de test et de l'infrastructure associée (virtualisation, automatisation, tests manuels), vérification quotidienne des builds, campagnes de test, métriques et tableaux de bord qualité, suivi des bugs et reporting.
 
