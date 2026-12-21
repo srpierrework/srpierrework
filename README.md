@@ -1,6 +1,6 @@
 # Stéphane Pierre
 
-**Operations Engineer — QA & tests logiciels**
+**Operations Engineer — Tests logiciels**
 
 Ingénieur exploitation et QA, avec une longue expérience en tests logiciels, assurance qualité et support d'applications métiers. Je veille à la fiabilité des environnements de production : supervision, gestion d'incidents, accompagnement des déploiements, en collaboration avec les équipes de développement et produit. J'aime automatiser et améliorer en continu les processus de test et d'exploitation.
 
@@ -13,7 +13,7 @@ Ingénieur exploitation et QA, avec une longue expérience en tests logiciels, a
 
 Exploitation et support d'applications métiers : supervision, traitement des incidents, déploiements, gestion des environnements, automatisation et industrialisation, fiabilité, disponibilité et performance, amélioration continue.
 
-### Consultant QA & testeur fonctionnel — TENOR
+### Testeur fonctionnel — TENOR
 *Octobre 2019 à juillet 2023 · Paris et périphérie*
 
 Définition et exécution de la stratégie de tests : tests fonctionnels, de régression, d'intégration et UAT, rédaction de cas de test, suivi des anomalies, reporting qualité, recette applicative et accompagnement des mises en production.
@@ -26,10 +26,10 @@ Tests d'applications du secteur de l'assurance : analyse des exigences, plans et
 ### Ingénieur test — Cross Database
 *Juillet 2009 à avril 2011 · Paris et périphérie*
 
-### Avanquest Software — La Garenne-Colombes
+### Tester, Team Leader - Avanquest Software — La Garenne-Colombes
 *1998 à 2009 · 11 ans*
 
-- **Responsable tests / QA Manager** (2007-2009) : encadrement de l'équipe QA, stratégie et plans de test, coordination des releases, indicateurs qualité, amélioration des processus.
+- **Responsable tests / Team Leader** (2007-2009) : encadrement de l'équipe de test, stratégie et plans de test, coordination des releases, amélioration des processus.
 - **Testeur logiciel senior** (2004-2007) : tests fonctionnels et de régression, automatisation, validation des versions, mentorat.
 - **Testeur logiciel** (1998-2004) : tests manuels d'applications Windows, compatibilité, suivi des défauts, validation des correctifs.
 
@@ -43,7 +43,7 @@ Tests d'applications du secteur de l'assurance : analyse des exigences, plans et
 
 ## Projet
 
-- **Multi Commander** : traduction française du logiciel.
+- **Multi Commander** : traduction française du logiciel. https://multicommander.com/
 
 ## Formation
 
