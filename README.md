@@ -68,7 +68,7 @@ Support technique aux revendeurs et utilisateurs pour les produits USRobotics, e
 
 ## Projet
 
-- **Multi Commander** : traduction française du logiciel. [https://](https://multicommander.com/)
+- **Multi Commander** : traduction française du logiciel. [https://multicommander.com](https://multicommander.com/)
 
 ## Formation
 
